@@ -1,0 +1,12 @@
+{
+  "name": "softaxiom-tools",
+  "owner": { "name": "Soft Axiom", "url": "https://softaxiom.com" },
+  "metadata": { "description": "Connect Claude to Soft Axiom Drive." },
+  "plugins": [
+    {
+      "name": "softaxiom",
+      "source": "./plugins/softaxiom",
+      "description": "Find and cite files or save a note in Soft Axiom Drive."
+    }
+  ]
+}
