@@ -1,9 +1,14 @@
 {
   "name": "softaxiom",
+  "displayName": "Soft Axiom",
   "version": "0.1.0",
   "description": "Find and cite files or save a note in Soft Axiom Drive.",
   "author": { "name": "Soft Axiom", "url": "https://softaxiom.com" },
   "homepage": "https://softaxiom.com/claude",
+  "repository": "https://github.com/oojuro/softaxiom-plugins",
+  "documentationUrl": "https://softaxiom.com/docs/mcp",
+  "supportUrl": "https://softaxiom.com/support",
   "privacyPolicyUrl": "https://softaxiom.com/privacy",
+  "termsOfServiceUrl": "https://softaxiom.com/terms",
   "license": "Apache-2.0"
 }
