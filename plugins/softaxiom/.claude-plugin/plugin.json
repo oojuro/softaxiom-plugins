@@ -1,7 +1,7 @@
 {
   "name": "softaxiom",
   "displayName": "Soft Axiom",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find and cite files or save a note in Soft Axiom Drive.",
   "author": { "name": "Soft Axiom", "url": "https://softaxiom.com" },
   "homepage": "https://softaxiom.com/claude",
